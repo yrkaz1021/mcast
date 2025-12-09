@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Forum&family=Francois+One&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+:root{
+    --primary: #0203452e;
+    --secondary:#d9e5ff;
+    --thirdary: #e4e4ee; 
+
+
+    --font-normal: forum, Arial, sans-serif;
+    --font-heading: francois one, Arial, sans-serif;
+
+    --space-0: 0; /* 0px */
+    --space-1: 0.5rem; /* 8px */
+    --space-2: 1rem; /* 16px */
+    --space-3: 2rem; /* 32px */
+
+   --shadow-dark: 0 0.1rem 0.2rem 0.1rem rgba(54, 48, 41, 0.2);
+   --shadow-light: 0 0.1rem 0.2rem 0.1rem rgba(255, 255, 255, 0.25);
+}
+
+
+* {
+    box-sizing: border-box;
+    /* will force elements to scale from the border instead*/
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: forum, Arial, sans-serif; 
+
+    line-height: 1.5;
+}
+
+h1, h2, h3, h4, h5, h6 {
+   font-family: 'Noto Serif', serif;
+   margin-bottom: 0.5rem;
+}
+
+:root{
+  --banner-bg: linear-gradient(90deg,#0d6efd,#6f9cff);
+  --banner-color: #fff;
+  --banner-height: 64px;
+  --max-width: 1100px;
+}
+
+*{box-sizing:border-box}
+body{margin:0;padding-top:var(--banner-height);font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial}
+
+.site-banner{
+  position:fixed;
+  top:0; left:0; right:0;
+  background:var(--banner-bg);
+  color:var(--banner-color);
+  z-index:1000;
+  box-shadow:0 2px 8px rgba(2,6,23,0.15);
+  height:var(--banner-height);
+  display:flex;
+  align-items:center;
+}
+
+.banner-inner{
+  width:100%;
+  max-width:var(--max-width);
+  margin:0 auto;
+  padding:0 16px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  justify-content:space-between;
+}
+
+/* left brand */
+.brand{
+  font-weight:700;
+  letter-spacing:0.3px;
+  font-size:1rem;
+}
+
+/* center message (will shrink on small screens) */
+.message{
+  flex:1 1 auto;
+  text-align:center;
+  font-size:0.95rem;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+.message a{ color:rgba(255,255,255,0.95); text-decoration:underline; }
+
+/* CTA button */
+.cta{
+  flex:0 0 auto;
+  background:rgba(255,255,255,0.12);
+  color:var(--banner-color);
+  padding:8px 12px;
+  border-radius:8px;
+  text-decoration:none;
+  font-weight:600;
+  transition:background .12s;
+}
+.cta:hover{ background:rgba(255,255,255,0.2); }
+
+/* Responsive tweaks */
+@media (max-width:640px){
+  .brand{display:none}
+  .message{font-size:0.9rem; text-align:left}
+  .banner-inner{gap:8px}
+}
