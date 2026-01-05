@@ -27,14 +27,96 @@
 
 body{
     font-family: forum, Arial, sans-serif; 
-
+    background-color: #ffffff;
     line-height: 1.5;
+    margin: 0;
 }
 
-h1, h2, h3, h4, h5, h6 {
-   font-family: 'Noto Serif', serif;
-   margin-bottom: 0.5rem;
+.header{
+    background-color: #062a73;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 0;
 }
+
+.logo{
+    width: 160px;
+    height: 90p;
+    background-color: #dbe6ff;
+    border-radius: 20px;
+}
+
+.header-content {
+    flex: 1;
+}
+
+.search-bar {
+width: 70%;
+height: 40px;
+background-color: #dbe6ff;
+border-radius: 20px;
+margin-bottom: 15px;
+}
+
+.header-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.btn.small {
+width: 140px;
+height: 30px;
+background-color: #dbe6ff;
+border-radius: 15px;
+}
+
+/*main layout*/
+.container {
+  padding: 50px 60px;
+  position: relative
+}
+
+.card-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 50px
+}
+
+.card {
+background-color: #dbe6ff;
+border-radius: 40px;
+padding: 30px;
+}
+
+.card-image {
+width: 100%;
+height: 260px;
+background-color: #062a73;
+border-radius: 40px;
+}
+
+.card-button {
+  margin-top: 30px;
+  height: 40px;
+  background-color: #062a73;
+  border-radius: 20px;
+}
+
+/* card are the ones that made the 3 main pictures and the grid acted as 3 columns of these pictures*/
+
+.floating-button {
+  position: fixed;
+  bottom: 40px;
+  right: 40px;
+  width: 80px;
+  height: 80px;
+  background-color: #062a73;
+  border-radius: 50%
+}
+
+
 
 :root{
   --banner-bg: linear-gradient(90deg,#0d6efd,#6f9cff);
@@ -105,4 +187,8 @@ body{margin:0;padding-top:var(--banner-height);font-family:system-ui,-apple-syst
   .brand{display:none}
   .message{font-size:0.9rem; text-align:left}
   .banner-inner{gap:8px}
+}
+
+.search-bar {
+  width: 100%
 }
