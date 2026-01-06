@@ -25,6 +25,11 @@
     padding: 0;
 }
 
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
 body{
     font-family: forum, Arial, sans-serif; 
     background-color: #ffffff;
@@ -44,7 +49,6 @@ body{
 .logo{
     width: 160px;
     height: 90p;
-    background-color: #dbe6ff;
     border-radius: 20px;
 }
 
@@ -74,14 +78,14 @@ border-radius: 15px;
 
 /*main layout*/
 .container {
-  padding: 50px 60px;
+  padding: 50px ;
   position: relative
 }
 
 .card-grid {
 display: grid;
-grid-template-columns: repeat(3, 1fr);
-gap: 50px
+grid-template-columns: repeat(3, 320px);
+gap: 50px;
 }
 
 .card {
@@ -102,6 +106,12 @@ border-radius: 40px;
   height: 40px;
   background-color: #062a73;
   border-radius: 20px;
+}
+
+.cards-wrapper {
+    width: 1060px;      
+    margin: 0 auto;        
+    overflow: hidden;
 }
 
 /* card are the ones that made the 3 main pictures and the grid acted as 3 columns of these pictures*/
